@@ -1,9 +1,11 @@
 # 统一行尾，避免 Windows 上 CRLF 污染 diff
 * text=auto eol=lf
 
-# 批处理必须是 CRLF，否则 cmd 会吞行
-*.bat text eol=crlf
-*.cmd text eol=crlf
+# 批处理必须原样保存 CRLF。
+# 注意这里不能用 `eol=crlf`：那只在 clone 检出时转换，仓库里存的仍然是 LF，
+# 于是从网页 raw / Release 源码 zip 下载拿到的是无法执行的坏文件。用 `-text` 彻底禁止转换。
+*.bat -text
+*.cmd -text
 
 # 二进制，不做行尾转换
 *.png binary
