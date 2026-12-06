@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robocopy 助手</title>
+    <script>
+      // 白屏诊断：前端脚本崩了就把错误直接画在页面上，
+      // 否则用户只能看到一片空白，无从反馈。
+      window.__bootError = function (tag, detail) {
+        var el = document.getElementById('boot-err');
+        if (!el) return;
+        el.style.display = 'block';
+        el.textContent += tag + ' ' + detail + '\n';
+      };
+      window.addEventListener('error', function (e) {
+        window.__bootError(
+          '[error]',
+          (e.message || e) + (e.filename ? '\n  at ' + e.filename + ':' + e.lineno : ''),
+        );
+      });
+      window.addEventListener('unhandledrejection', function (e) {
+        var r = e.reason;
+        window.__bootError('[reject]', r && r.stack ? r.stack : String(r));
+      });
+    </script>
+    <style>
+      #boot-err {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        padding: 24px;
+        background: #fdf2f2;
+        color: #9b1c1c;
+        font: 13px/1.6 Consolas, 'Courier New', monospace;
+        white-space: pre-wrap;
+        overflow: auto;
+      }
+      /* 启动底色，避免 WebView 首帧白闪 */
+      html,
+      body {
+        background: #f6f7f9;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot-err"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

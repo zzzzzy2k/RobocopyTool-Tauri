@@ -1,0 +1,13 @@
+# 统一行尾，避免 Windows 上 CRLF 污染 diff
+* text=auto eol=lf
+
+# 批处理必须是 CRLF，否则 cmd 会吞行
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制，不做行尾转换
+*.png binary
+*.jpg binary
+*.ico binary
+*.exe binary
+*.dll binary

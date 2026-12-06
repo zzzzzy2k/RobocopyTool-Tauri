@@ -1,0 +1,45 @@
+# ============ 依赖与构建产物 ============
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# 交付的 exe 不进仓库（作为 Release 附件发布）
+/*.exe
+/release/
+
+# ============ 本地环境与密钥 ============
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ============ 日志与临时文件 ============
+*.log
+logs/
+_tmp/
+tmp/
+*.tmp
+
+# 开发期调试脚本与截图（README 引用的 docs/*.png 要保留，所以只按前缀排除）
+_dev*.png
+_dev*.html
+_dev*.mjs
+_dev*.py
+_dev*.log
+
+# ============ 编辑器 / 系统 ============
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============ 调试符号 ============
+*.pdb
+*.dSYM/
