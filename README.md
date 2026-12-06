@@ -158,6 +158,9 @@ python _devprint.py         # PrintWindow 抓窗口（WebView2 可能白，仅�
 | 结束统计 | 纯文本 | 文本 + 结构化统计卡（文件/字节/耗时/速度） |
 | 危险确认 | 系统对话框 | 应用内弹窗，列出具体会删什么 |
 
+> Python 版源码保留在 [`legacy/python/`](legacy/python/)，**仅作历史参考、不再维护** ——
+> 它有零环境依赖的优点（有 Python + tkinter 就能跑），但需要装 Python，不如直接下 exe 省事。
+
 ## 已知限制
 
 - 仅支持 Windows（robocopy 是 Windows 组件）

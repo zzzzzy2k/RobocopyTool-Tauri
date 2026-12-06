@@ -25,6 +25,9 @@ _tmp/
 tmp/
 *.tmp
 
+# 旧的 Python 版会把 config.json 写在它自己目录里
+legacy/python/config.json
+
 # 开发期调试脚本与截图（README 引用的 docs/*.png 要保留，所以只按前缀排除）
 _dev*.png
 _dev*.html
