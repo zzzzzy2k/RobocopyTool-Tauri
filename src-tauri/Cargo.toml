@@ -3,6 +3,7 @@ name = "robocopy-tool-tauri"
 version = "2.0.0"
 description = "Robocopy 图形助手（Tauri 2 版）"
 authors = ["zzy"]
+license = "MIT"
 edition = "2021"
 rust-version = "1.77"
 

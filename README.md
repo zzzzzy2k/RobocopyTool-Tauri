@@ -164,3 +164,7 @@ python _devprint.py         # PrintWindow 抓窗口（WebView2 可能白，仅�
 - 停止是 `TerminateProcess` 级别的强杀，robocopy 不会走收尾流程（已在传输中的文件可能不完整）
 - 输出渲染上限 1200 行，更早的行不参与滚动（统计与错误摘要仍在完整内容上计算）
 - 默认带 `--no-sandbox`（见上一节）
+
+## License
+
+[MIT](LICENSE) © 2026 zzzzzy2k

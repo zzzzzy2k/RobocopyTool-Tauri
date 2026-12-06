@@ -3,6 +3,7 @@
   "private": true,
   "version": "2.0.0",
   "type": "module",
+  "license": "MIT",
   "description": "Robocopy 图形助手（Tauri 2 + React 19 + TypeScript）",
   "scripts": {
     "dev": "tauri dev",
